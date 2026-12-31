@@ -1,20 +1,31 @@
+<div align="center">
+
 # AIconPack
 
-[![Python](https://img.shields.io/badge/Python-3.10%2B-3776ab?style=flat-square)](https://www.python.org/)
-[![Packaging](https://img.shields.io/badge/Packaging-PyInstaller-f59e0b?style=flat-square)](https://pyinstaller.org/)
-[![Maintainer](https://img.shields.io/badge/Maintainer-%40ossmirror--ops-10b981?style=flat-square)](https://github.com/ossmirror-ops)
+<p>Cross-platform Python toolkit for AI icon generation, image processing, and PyInstaller builds.</p>
 
-Cross-platform Python toolkit for AI-assisted application icon generation, batch image processing, and PyInstaller desktop packaging.
+<p>
+<img src="https://img.shields.io/badge/Python-3.10%2B-3776ab?style=flat-square" alt="Python"> <img src="https://img.shields.io/badge/Packager-PyInstaller-f59e0b?style=flat-square" alt="PyInstaller">
+<a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-10b981?style=flat-square" alt="License"></a>
+</p>
+
+<p><strong>English</strong> · <a href="README.zh-CN.md">简体中文</a></p>
+
+</div>
+
+---
 
 ## Overview
 
-AIconPack consolidates icon design and executable packaging into a single cohesive workflow (`aiconpack.py`), allowing developers to generate production icons and bundle standalone desktop executables in minutes.
+AIconPack unifies AI-assisted icon synthesis, multi-size ICO/ICNS export, and PyInstaller executable packaging inside a single modular Python codebase (`aiconpack.py`).
 
-## Core Modules
+## Key Features
 
-1. **IconGenerator**: Calls OpenAI-compatible image APIs with prompt templates, batch export, compression, and multi-resolution `.ico` / `.icns` conversion.
-2. **PyInstallerPacker**: Wraps PyInstaller with clean presets for `onefile`, `noconsole`, UPX compression, hidden imports, and icon embedding.
-3. **AIconPackGUI**: Desktop interface built with `customtkinter` for visual configuration and one-click builds.
+| Capability | Description |
+|---|---|
+| **IconGenerator** | Generates icons via OpenAI-compatible image APIs with prompt templates and batch `.ico`/`.icns` export. |
+| **PyInstallerPacker** | Clean wrapper for `onefile`, `noconsole`, UPX compression, hidden imports, and icon embedding. |
+| **AIconPackGUI** | Modern desktop GUI powered by `customtkinter` for one-click visual builds. |
 
 ## Quick Start
 
@@ -25,6 +36,10 @@ pip install -r requirements.txt
 python aiconpack.py
 ```
 
-## Maintainer
+## Security
 
-Maintained by [David Martinez (`@ossmirror-ops`)](https://github.com/ossmirror-ops) · [ossmirror.org](https://ossmirror.org)
+Please review [SECURITY.md](SECURITY.md) or email `security@ossmirror.org` for responsible disclosure.
+
+## License
+
+Distributed under the [MIT License](LICENSE). Copyright &copy; 2026 [David Martinez (`@ossmirror-ops`)](https://github.com/ossmirror-ops) · [ossmirror.org](https://ossmirror.org).
